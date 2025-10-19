@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F4F6FA"
+    android:padding="20dp"
+    tools:context=".Search">
+
+    <TextView
+        android:id="@+id/tvSearchTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🎥 Search Movies by Year"
+        android:textSize="22sp"
+        android:textColor="#1A237E"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:layout_marginBottom="12dp"
+        android:padding="10dp"
+        android:elevation="3dp" />
+
+    <EditText
+        android:layout_width="wrap_content"
+        android:id="@+id/etyear1"
+        android:hint="Enter year to Search"
+        android:layout_height="wrap_content"/>
+    <!-- List of results -->
+    <ListView
+        android:id="@+id/lvsMovies"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@android:color/white"
+        android:divider="#E0E0E0"
+        android:dividerHeight="1dp"
+        android:padding="8dp"
+        android:clipToPadding="false"
+        android:elevation="2dp"
+        android:layout_marginBottom="10dp" />
+
+    <!-- Button -->
+    <Button
+        android:id="@+id/btnlist"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Show Movies of This Year"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#3949AB"
+        android:padding="12dp"
+        android:elevation="4dp" />
+
+</LinearLayout>
